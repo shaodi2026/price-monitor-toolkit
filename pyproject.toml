@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "price-monitor-toolkit"
+version = "0.1.0"
+description = "Zero-dependency price monitoring toolkit: CSV import and cleaning, historical series, alerts, competitor price gaps and Markdown reports."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "price-monitor-toolkit contributors" }]
+keywords = ["price-monitoring", "ecommerce", "procurement", "price-comparison"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
